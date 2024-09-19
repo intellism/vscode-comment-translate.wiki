@@ -3,7 +3,7 @@
 To ensure the availability of the plugin's service, the plugin supports multiple translation services and allows adding custom translation services via plugins. Users can select the desired translation service through the plugin configuration.
 ![Switch Translation Service](https://github.com/intellism/deepl-translate/raw/master/image/select.png)
 
-## Built-in Translation Service List
+## Translation Service List
 
 |  Translation Service     | Free Service |      Additional Cost     |  Tutorial |
 | ----------- | ----------| ----------------- | ----------------- |
