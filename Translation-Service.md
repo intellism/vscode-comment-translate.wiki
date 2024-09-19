@@ -24,6 +24,7 @@ Given the many translation services, especially the effectiveness of various AI 
 ### Developing a Translation Service Plugin
 
 A translation service plugin exposes the translation service to the Comment Translate plugin. It needs to implement the `ITranslate` interface and register the service at the plugin's entry point. When users select a translation service, the plugin-configured title and keywords will be displayed. When users switch to the plugin, it will start and send the translation request to the plugin.
+**Note**: The same plugin can contribute multiple translation service items, and existing plugins can also contribute translation services.
 
 1. **Create Plugin**: Create a VSCode plugin project, [Documentation](https://code.visualstudio.com/api/get-started/your-first-extension)
 2. **Declare Service**: Declare the translation service configuration in `package.json`. The configuration key is `translates`, declaring the service name and title, with `keywords` set to `translateSource`, so it can be searched.
