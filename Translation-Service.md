@@ -9,7 +9,7 @@ To ensure the availability of the plugin's service, the plugin supports multiple
 | ----------- | ----------| ----------------- | ----------------- |
 | Google Translate | Unlimited Free |  - | Built-in service, network issues in some regions, excessive use in LAN may cause IP rate limiting |
 | Bing Translate | Unlimited Free |  - | Built-in service |
-| Tencent Interactive Translation | Unlimited Free |  - | Recommended usage, good effect and response. [TranSmart Plugin](https://marketplace.visualstudio.com/items?itemName=naomi233.comment-translate-transmart) |
+| Tencent TranSmart | Unlimited Free |  - | Recommended usage, good effect and response. [TranSmart Plugin](https://marketplace.visualstudio.com/items?itemName=naomi233.comment-translate-transmart) |
 | Alibaba Translation | 1 million characters per month |  50 CNY/1 million characters	 | Built-in. [Apply for API key here](https://bobtranslate.com/service/translate/ali.html) |
 | DeepL | 500,000 characters per month |  4.99 Euros base fee per month + 20 Euros/1 million characters	 | [DeepL Plugin](https://marketplace.visualstudio.com/items?itemName=intellsmi.deepl-translate), [Apply for API key here](https://bobtranslate.com/service/translate/deepl.html) |
 | Tencent Cloud | 5 million characters per month |  58 CNY/1 million characters		 | [Tecent Cloud Plugin](https://marketplace.visualstudio.com/items?itemName=Kaiqun.tencent-cloud-translate), [Apply for API key here](https://cloud.tencent.com/product/tmt) |
