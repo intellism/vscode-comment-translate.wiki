@@ -16,6 +16,7 @@ To ensure the availability of the plugin's service, the plugin supports multiple
 | Chatgpt | None |  $0.002 / 1K tokens（GPT 3.5）			 | [ChatGPT Reverse Proxy API Support](https://marketplace.visualstudio.com/items?itemName=upupnoah.chatgpt-comment-translateX), [ChatGPT](https://marketplace.visualstudio.com/items?itemName=kitiho.chatgpt-comment-translate), [Apply for API key here](https://bobtranslate.com/service/translate/openai.html) |
 
 **Note**: The above costs are for reference only. The actual fees should be based on the service provider's official website. Other translation services provided by plugins can be found in the plugin marketplace by searching `@tag:translateSource`.
+![image](https://github.com/user-attachments/assets/9cb8d6ea-f0a0-4b11-a9b0-66192dc7f671)
 
 ## Custom Extension of Translation Services
 Given the many translation services, especially the effectiveness of various AI large models over traditional translation services, we also support adding custom translation services via plugins. Developers can refer to [Deepl example](https://github.com/intellism/deepl-translate) to implement custom services.
